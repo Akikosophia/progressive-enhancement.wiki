@@ -6,8 +6,23 @@ Ik heb gekozen om een carousel, rating en menu te maken
 
 ![20240401_104911](https://github.com/Akikosophia/progressive-enhancement/assets/144008863/470a8e19-9790-49b3-bab3-1f933db8dd5c)
 
-## Bouwen: Code
+## Bouwen: Coderen menu
+
+[HTML: Menu](https://github.com/Akikosophia/progressive-enhancement/blob/9fd3aa69fc31f4158b4a9521d45d8dcca3850872/menu.html#L130-L178)
+
+[CSS MENU](https://github.com/Akikosophia/progressive-enhancement/blob/9fd3aa69fc31f4158b4a9521d45d8dcca3850872/menu.html#L11-L113)
 
 
+## Bouwen: Coderen rating
 
 
+[CSS:  Rating](https://github.com/Akikosophia/progressive-enhancement/blob/9fd3aa69fc31f4158b4a9521d45d8dcca3850872/rating.html#L10-L30)
+
+[HTML: Rating](https://github.com/Akikosophia/progressive-enhancement/blob/9fd3aa69fc31f4158b4a9521d45d8dcca3850872/rating.html#L46-L78)
+
+
+## Bouwen: Coderen carousel
+
+[CSS: carousel](https://github.com/Akikosophia/progressive-enhancement/blob/9fd3aa69fc31f4158b4a9521d45d8dcca3850872/carrousel.html#L14-L87)
+
+[HTML : carousel](https://github.com/Akikosophia/progressive-enhancement/blob/9fd3aa69fc31f4158b4a9521d45d8dcca3850872/carrousel.html#L96-L152)
