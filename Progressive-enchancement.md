@@ -26,3 +26,5 @@ Ik heb gekozen om een carousel, rating en menu te maken
 [CSS: carousel](https://github.com/Akikosophia/progressive-enhancement/blob/9fd3aa69fc31f4158b4a9521d45d8dcca3850872/carrousel.html#L14-L87)
 
 [HTML : carousel](https://github.com/Akikosophia/progressive-enhancement/blob/9fd3aa69fc31f4158b4a9521d45d8dcca3850872/carrousel.html#L96-L152)
+
+Integreren: [Progressive enchancement](https://akikosophia.github.io/progressive-enhancement/)
