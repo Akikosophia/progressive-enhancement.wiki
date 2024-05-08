@@ -12,6 +12,7 @@ Ik heb gekozen om een carousel, rating en menu te maken
 
 [CSS MENU](https://github.com/Akikosophia/progressive-enhancement/blob/9fd3aa69fc31f4158b4a9521d45d8dcca3850872/menu.html#L11-L113)
 
+Testen: Ik heb dit op andere devices getest.
 
 ## Bouwen: Coderen rating
 
@@ -20,11 +21,14 @@ Ik heb gekozen om een carousel, rating en menu te maken
 
 [HTML: Rating](https://github.com/Akikosophia/progressive-enhancement/blob/9fd3aa69fc31f4158b4a9521d45d8dcca3850872/rating.html#L46-L78)
 
+Testen: Ik heb dit op andere devices getest.
 
 ## Bouwen: Coderen carousel
 
 [CSS: carousel](https://github.com/Akikosophia/progressive-enhancement/blob/9fd3aa69fc31f4158b4a9521d45d8dcca3850872/carrousel.html#L14-L87)
 
 [HTML : carousel](https://github.com/Akikosophia/progressive-enhancement/blob/9fd3aa69fc31f4158b4a9521d45d8dcca3850872/carrousel.html#L96-L152)
+
+Testen: Ik heb dit op andere devices getest.
 
 Integreren: [Progressive enchancement](https://akikosophia.github.io/progressive-enhancement/)
